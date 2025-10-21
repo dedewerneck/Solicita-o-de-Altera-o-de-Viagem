@@ -1,0 +1,3799 @@
+import React from "react";
+import styled from "styled-components";
+
+const StyledImageCCPRCOONECTA = styled.img`
+  flex: 1 1 0;
+  height: 32px;
+  position: relative;
+`;
+
+const StyledJoosilvaspan = styled.span`
+  color: white;
+  font-size: 15px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 22.50px;
+  word-wrap: break-word;
+`;
+
+const StyledVector03 = styled.div`
+  width: 5px;
+  height: 10px;
+  left: 16px;
+  top: 7px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledVector05 = styled.div`
+  width: 6px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  position: absolute;
+  outline: 2px white solid;
+  outline-offset: -1px;
+`;
+
+const StyledSolicitaodealteraodeviagemspan = styled.span`
+  color: #04AF9E;
+  font-size: 34px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 51px;
+  word-wrap: break-word;
+`;
+
+const StyledVisodosolicitantevocpoderegistrareditarspan = styled.span`
+  color: #333333;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const Styled1086postoccpralvinopolisspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector06 = styled.div`
+  width: 8px;
+  height: 4px;
+  left: 4px;
+  top: 6px;
+  position: absolute;
+  outline: 1.33px #717182 solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledOutubro2025span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector07 = styled.div`
+  width: 8px;
+  height: 4px;
+  left: 4px;
+  top: 6px;
+  position: absolute;
+  outline: 1.33px #717182 solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledStatusspan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledVector08 = styled.div`
+  width: 6.67px;
+  height: 6.67px;
+  left: 0.67px;
+  top: 0.67px;
+  position: absolute;
+  background: #04AF9E;
+  outline: 0.67px #04AF9E solid;
+  outline-offset: -0.33px;
+`;
+
+const StyledTodosspan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton03 = styled.button`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 26843500px;
+  border: 0.80px #99A1AF solid;
+`;
+
+const StyledPendentespan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton04 = styled.button`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 26843500px;
+  border: 0.80px #99A1AF solid;
+`;
+
+const StyledEmalteraospan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton05 = styled.button`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 26843500px;
+  border: 0.80px #99A1AF solid;
+`;
+
+const StyledAprovadospan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton06 = styled.button`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 26843500px;
+  border: 0.80px #99A1AF solid;
+`;
+
+const StyledRejeitadospan = styled.span`
+  color: #364153;
+  font-size: 16px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 24px;
+  word-wrap: break-word;
+`;
+
+const StyledVector09 = styled.div`
+  width: 13.33px;
+  height: 9.33px;
+  left: 1.33px;
+  top: 3.33px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector10 = styled.div`
+  width: 4px;
+  height: 4px;
+  left: 6px;
+  top: 6px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVisualizarspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector11 = styled.div`
+  width: 12px;
+  height: 12px;
+  left: 2px;
+  top: 2px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector12 = styled.div`
+  width: 9.33px;
+  height: 9.33px;
+  left: 5.33px;
+  top: 1.34px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledEditarspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector15 = styled.div`
+  width: 9.33px;
+  height: 10.67px;
+  left: 3.33px;
+  top: 4px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector17 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 5.33px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledExcluirspan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector18 = styled.div`
+  width: 13.33px;
+  height: 13.33px;
+  left: 1.33px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector19 = styled.div`
+  width: 7.29px;
+  height: 7.29px;
+  left: 7.28px;
+  top: 1.43px;
+  position: absolute;
+  outline: 1.33px white solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledEnviarparaaprovaospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledNovasolicitaospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 500;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledItensporpginaspan = styled.span`
+  color: #364153;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled10span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector22 = styled.div`
+  width: 8px;
+  height: 4px;
+  left: 4px;
+  top: 6px;
+  position: absolute;
+  outline: 1.33px #717182 solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledPgina1de2span = styled.span`
+  color: #364153;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector23 = styled.div`
+  width: 3.33px;
+  height: 6.67px;
+  left: 4px;
+  top: 4.67px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector24 = styled.div`
+  width: 3.33px;
+  height: 6.67px;
+  left: 8.67px;
+  top: 4.67px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector25 = styled.div`
+  width: 4px;
+  height: 8px;
+  left: 6px;
+  top: 4px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector26 = styled.div`
+  width: 4px;
+  height: 8px;
+  left: 6px;
+  top: 4px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector27 = styled.div`
+  width: 3.33px;
+  height: 6.67px;
+  left: 4px;
+  top: 4.67px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector28 = styled.div`
+  width: 3.33px;
+  height: 6.67px;
+  left: 8.67px;
+  top: 4.67px;
+  position: absolute;
+  outline: 1.33px #0A0A0A solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledSelecionarspan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledDataspan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledVector29 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 8.67px;
+  top: 10.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector31 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 2px;
+  top: 2.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledStatusspan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledVector33 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 8.67px;
+  top: 10.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector35 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 2px;
+  top: 2.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledViagemspan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledVector37 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 8.67px;
+  top: 10.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector39 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 2px;
+  top: 2.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledMotivospan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledVector41 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 8.67px;
+  top: 10.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector43 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 2px;
+  top: 2.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledTipodealteraospan = styled.span`
+  color: #0A0A0A;
+  font-size: 17px;
+  font-family: Roboto;
+  font-weight: 600;
+  line-height: 24.29px;
+  word-wrap: break-word;
+`;
+
+const StyledVector45 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 8.67px;
+  top: 10.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector47 = styled.div`
+  width: 5.33px;
+  height: 2.67px;
+  left: 2px;
+  top: 2.67px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledPrimitivebutton08 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled15032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPendentespan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled2390045span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlteraonecessriadevidoamudanaderotaporspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarrotaspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton10 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled14032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledEmalteraospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled2390046span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAjustenalitragemdosvalesconformesolicitaospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarlitragemvalesspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton12 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  opacity: 0.50;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled13032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovadospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector49 = styled.div`
+  width: 12px;
+  height: 7.33px;
+  left: 2px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector50 = styled.div`
+  width: 6.67px;
+  height: 6px;
+  left: 4.67px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const Styled2390047span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledMudanadedestinospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterardestinospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton15 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  opacity: 0.50;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled12022024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledRejeitadospan = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector51 = styled.div`
+  width: 12px;
+  height: 7.33px;
+  left: 2px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector52 = styled.div`
+  width: 6.67px;
+  height: 6px;
+  left: 4.67px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const Styled2390048span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledSolicitaodealteraoderotaparasopaulospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarrota01span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton18 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled10012024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPendente01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled2390049span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAjustedecronogramaparariodejaneirospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarcronogramaspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton20 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled20032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledEmalterao01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled2390050span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlteraodemotoristaporindisponibilidadespan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterartransportadoraplacacaminhaospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton22 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  opacity: 0.50;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled18032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector53 = styled.div`
+  width: 12px;
+  height: 7.33px;
+  left: 2px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector54 = styled.div`
+  width: 6.67px;
+  height: 6px;
+  left: 4.67px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const Styled2390051span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledMudanadeveculopormanutenopreventivaspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarveculospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton25 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled16032024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPendente02span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const Styled2390052span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledReagendamentoporferiadomunicipalspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterardataviagemspan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton27 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18px;
+  position: absolute;
+  opacity: 0.50;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled15022024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledRejeitado01span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector55 = styled.div`
+  width: 12px;
+  height: 7.33px;
+  left: 2px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector56 = styled.div`
+  width: 6.67px;
+  height: 6px;
+  left: 4.67px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const Styled2390053span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledSolicitaodealteraoforadoprazospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarrota02span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledPrimitivebutton30 = styled.button`
+  width: 16px;
+  height: 16px;
+  left: 44.46px;
+  top: 18.20px;
+  position: absolute;
+  opacity: 0.50;
+  background: #F3F3F5;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  border: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const Styled14022024span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAprovado02span = styled.span`
+  color: white;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledVector57 = styled.div`
+  width: 12px;
+  height: 7.33px;
+  left: 2px;
+  top: 7.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const StyledVector58 = styled.div`
+  width: 6.67px;
+  height: 6px;
+  left: 4.67px;
+  top: 1.33px;
+  position: absolute;
+  outline: 1.33px #99A1AF solid;
+  outline-offset: -0.67px;
+`;
+
+const Styled2390054span = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAjustedehorrioconformedisponibilidadedocliespan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledAlterarhorriospan = styled.span`
+  color: #0A0A0A;
+  font-size: 14px;
+  font-family: Roboto;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+`;
+
+const StyledText = styled.div`
+  width: 69.90px;
+  height: 22.50px;
+  position: relative;
+`;
+
+const StyledHeading1 = styled.div`
+  flex: 1 1 0;
+  height: 51px;
+  position: relative;
+`;
+
+const StyledRoleBanner = styled.div`
+  align-self: stretch;
+  height: 48px;
+  position: relative;
+  opacity: 0.65;
+`;
+
+const StyledPrimitivespan = styled.div`
+  width: 216.39px;
+  height: 20px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledPrimitivespan01 = styled.div`
+  width: 85.89px;
+  height: 20px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledText01 = styled.div`
+  width: 51.34px;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledLabel = styled.div`
+  width: 44.41px;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledLabel01 = styled.div`
+  flex: 1 1 0;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledLabel02 = styled.div`
+  flex: 1 1 0;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledLabel03 = styled.div`
+  flex: 1 1 0;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledLabel04 = styled.div`
+  flex: 1 1 0;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledApp01 = styled.div`
+  width: 61.95px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledApp02 = styled.div`
+  width: 36.88px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledApp03 = styled.div`
+  width: 42.34px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledApp04 = styled.div`
+  width: 141.57px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledApp05 = styled.div`
+  width: 106.29px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledText02 = styled.div`
+  width: 105.49px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledPrimitivespan03 = styled.div`
+  width: 15.78px;
+  height: 20px;
+  overflow: hidden;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledText03 = styled.div`
+  width: 85.31px;
+  height: 20px;
+  position: relative;
+`;
+
+const StyledTableHead = styled.div`
+  width: 97.34px;
+  height: 40px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledText04 = styled.div`
+  width: 35.34px;
+  height: 24.27px;
+  position: relative;
+`;
+
+const StyledText05 = styled.div`
+  width: 50.15px;
+  height: 24.27px;
+  position: relative;
+`;
+
+const StyledText06 = styled.div`
+  width: 57.80px;
+  height: 24.27px;
+  position: relative;
+`;
+
+const StyledText07 = styled.div`
+  width: 53.05px;
+  height: 24.27px;
+  position: relative;
+`;
+
+const StyledText08 = styled.div`
+  width: 133.46px;
+  height: 24.27px;
+  position: relative;
+`;
+
+const StyledTableCell01 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge = styled.div`
+  width: 130px;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  background: #BED139;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableCell03 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable06 = styled.div`
+  width: 546.24px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell05 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell07 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge01 = styled.div`
+  width: 133.39px;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  background: #018670;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableCell09 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable07 = styled.div`
+  width: 379.30px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell11 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell13 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge02 = styled.div`
+  flex: 1 1 0;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #04AF9E;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTableCell15 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable09 = styled.div`
+  width: 128.29px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell17 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell19 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge03 = styled.div`
+  flex: 1 1 0;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #F44336;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTableCell21 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable11 = styled.div`
+  width: 298.18px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell23 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell25 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge04 = styled.div`
+  width: 130px;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  background: #BED139;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableCell27 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable12 = styled.div`
+  width: 264px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell29 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell31 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge05 = styled.div`
+  width: 133.39px;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  background: #018670;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableCell33 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable13 = styled.div`
+  width: 278.83px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell35 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell37 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge06 = styled.div`
+  flex: 1 1 0;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #04AF9E;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTableCell39 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable15 = styled.div`
+  width: 301.61px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell41 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell43 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge07 = styled.div`
+  width: 130px;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  background: #BED139;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableCell45 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable16 = styled.div`
+  width: 240.73px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell47 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell49 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge08 = styled.div`
+  flex: 1 1 0;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #F44336;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTableCell51 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable18 = styled.div`
+  width: 238.68px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell53 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell55 = styled.div`
+  width: 100px;
+  height: 52px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledStatusBadge09 = styled.div`
+  flex: 1 1 0;
+  height: 32px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: #04AF9E;
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledTableCell57 = styled.div`
+  width: 120px;
+  height: 52px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable20 = styled.div`
+  width: 335.48px;
+  height: 18.40px;
+  left: 0px;
+  top: 0.80px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell59 = styled.div`
+  width: 260.24px;
+  height: 52px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon = styled.div`
+  align-self: stretch;
+  height: 24px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon01 = styled.div`
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon02 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0.50;
+  overflow: hidden;
+`;
+
+const StyledIcon03 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0.50;
+  overflow: hidden;
+`;
+
+const StyledIcon04 = styled.div`
+  width: 8px;
+  height: 8px;
+  left: 3.20px;
+  top: -4px;
+  position: absolute;
+  overflow: hidden;
+`;
+
+const StyledIcon05 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon06 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon07 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon08 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon09 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon10 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0.50;
+  overflow: hidden;
+`;
+
+const StyledIcon11 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon12 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon13 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon14 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledIcon15 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+`;
+
+const StyledIcon16 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+`;
+
+const StyledIcon17 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+`;
+
+const StyledIcon18 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+`;
+
+const StyledIcon19 = styled.div`
+  width: 16px;
+  height: 16px;
+  position: relative;
+  opacity: 0;
+  overflow: hidden;
+`;
+
+const StyledTableCell = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell06 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell12 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon20 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTableCell18 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon21 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTableCell24 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell30 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell36 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon22 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTableCell42 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell48 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon23 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledTableCell54 = styled.div`
+  width: 97.34px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledIcon24 = styled.div`
+  align-self: stretch;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+`;
+
+const StyledContainer02 = styled.div`
+  align-self: stretch;
+  height: 118px;
+  padding-left: 40px;
+  padding-right: 40px;
+  background: #F3F4F6;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.10);
+  justify-content: flex-start;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledStatusFilters02 = styled.div`
+  width: 92.35px;
+  height: 24px;
+  left: 92.41px;
+  top: 0px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledStatusFilters03 = styled.div`
+  width: 120.36px;
+  height: 24px;
+  left: 208.76px;
+  top: 0px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledStatusFilters04 = styled.div`
+  width: 92.68px;
+  height: 24px;
+  left: 353.12px;
+  top: 0px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledStatusFilters05 = styled.div`
+  width: 92.21px;
+  height: 24px;
+  left: 469.80px;
+  top: 0px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledTableCell02 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivebutton09 = styled.button`
+  width: 546.24px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledTableCell08 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivebutton11 = styled.button`
+  width: 379.30px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledPrimitivebutton14 = styled.button`
+  width: 128.29px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledPrimitivebutton17 = styled.button`
+  width: 298.18px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledTableCell26 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivebutton19 = styled.button`
+  width: 264px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledTableCell32 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivebutton21 = styled.button`
+  width: 278.83px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledPrimitivebutton24 = styled.button`
+  width: 301.61px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledTableCell44 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivebutton26 = styled.button`
+  width: 240.73px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledPrimitivebutton29 = styled.button`
+  width: 238.68px;
+  height: 20px;
+  left: 8.40px;
+  top: 16px;
+  position: absolute;
+`;
+
+const StyledPrimitivebutton32 = styled.button`
+  width: 335.48px;
+  height: 20px;
+  left: 8.40px;
+  top: 16.20px;
+  position: absolute;
+`;
+
+const StyledSlotClone = styled.div`
+  width: 24px;
+  height: 24px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledContainer01 = styled.div`
+  width: 109.90px;
+  height: 24px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledPrimitivebutton = styled.button`
+  align-self: stretch;
+  height: 46px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: white;
+  border-radius: 4px;
+  outline: 0.80px #99A1AF solid;
+  outline-offset: -0.80px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton01 = styled.button`
+  align-self: stretch;
+  height: 46px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: white;
+  border-radius: 4px;
+  outline: 0.80px #99A1AF solid;
+  outline-offset: -0.80px;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledButton = styled.button`
+  width: 109.95px;
+  height: 40px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  opacity: 0.50;
+  background: #94A3B8;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButton01 = styled.button`
+  width: 84.88px;
+  height: 40px;
+  left: 121.95px;
+  top: 0px;
+  position: absolute;
+  opacity: 0.50;
+  background: #94A3B8;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButton02 = styled.button`
+  width: 90.34px;
+  height: 40px;
+  left: 218.82px;
+  top: 0px;
+  position: absolute;
+  opacity: 0.50;
+  background: #94A3B8;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButton03 = styled.button`
+  width: 189.57px;
+  height: 40px;
+  left: 321.16px;
+  top: 0px;
+  position: absolute;
+  opacity: 0.50;
+  background: #94A3B8;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledButton04 = styled.button`
+  width: 154.29px;
+  height: 40px;
+  left: 522.74px;
+  top: 0px;
+  position: absolute;
+  background: #04AF9E;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton07 = styled.button`
+  width: 70px;
+  height: 36px;
+  padding-left: 12px;
+  padding-right: 12px;
+  background: #F3F3F5;
+  border-radius: 8px;
+  outline: 0.80px rgba(0, 0, 0, 0) solid;
+  outline-offset: -0.80px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+`;
+
+const StyledButton05 = styled.button`
+  width: 24px;
+  height: 24px;
+  padding-top: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  opacity: 0.50;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledButton06 = styled.button`
+  width: 24px;
+  height: 24px;
+  padding-top: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  opacity: 0.50;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledButton07 = styled.button`
+  width: 24px;
+  height: 24px;
+  padding-top: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledButton08 = styled.button`
+  flex: 1 1 0;
+  height: 24px;
+  padding-top: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable01 = styled.div`
+  width: 83.20px;
+  height: 24.27px;
+  left: 8.40px;
+  top: 7.66px;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable02 = styled.div`
+  width: 154px;
+  height: 24.27px;
+  left: 8.40px;
+  top: 7.66px;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable03 = styled.div`
+  width: 103.20px;
+  height: 24.27px;
+  left: 8.40px;
+  top: 7.66px;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable04 = styled.div`
+  width: 672.03px;
+  height: 24.27px;
+  left: 8.40px;
+  top: 7.66px;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable05 = styled.div`
+  width: 243.44px;
+  height: 24.27px;
+  left: 8.40px;
+  top: 7.66px;
+  position: absolute;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton13 = styled.button`
+  width: 16px;
+  height: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton16 = styled.button`
+  width: 16px;
+  height: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton23 = styled.button`
+  width: 16px;
+  height: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton28 = styled.button`
+  width: 16px;
+  height: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton31 = styled.button`
+  width: 16px;
+  height: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledTableCell04 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell10 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell16 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell22 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell28 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell34 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell40 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell46 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell52 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell58 = styled.div`
+  width: 688.83px;
+  height: 52px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledContainer = styled.div`
+  width: 150px;
+  height: 32px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+`;
+
+const StyledContainer04 = styled.div`
+  width: 1074.20px;
+  left: 0px;
+  top: -4px;
+  position: absolute;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledContainer05 = styled.div`
+  width: 353px;
+  left: 1086.20px;
+  top: -4px;
+  position: absolute;
+  border-radius: 4px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledPrimitivebutton02 = styled.button`
+  width: 16px;
+  height: 16px;
+  padding-top: 8px;
+  padding-bottom: 0.80px;
+  padding-left: 0.80px;
+  padding-right: 0.80px;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 26843500px;
+  outline: 0.80px #04AF9E solid;
+  outline-offset: -0.80px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+const StyledContainer06 = styled.div`
+  width: 677.03px;
+  height: 40px;
+  left: 762.18px;
+  top: 108px;
+  position: absolute;
+`;
+
+const StyledContainer09 = styled.div`
+  width: 183.49px;
+  height: 36px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+`;
+
+const StyledContainer10 = styled.div`
+  width: 108px;
+  height: 24px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4px;
+  display: flex;
+`;
+
+const StyledTableHead01 = styled.div`
+  width: 100px;
+  height: 40px;
+  left: 97.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableHead02 = styled.div`
+  width: 170.80px;
+  height: 40px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableHead03 = styled.div`
+  width: 120px;
+  height: 40px;
+  left: 368.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableHead04 = styled.div`
+  width: 688.83px;
+  height: 40px;
+  left: 488.14px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableHead05 = styled.div`
+  width: 260.24px;
+  height: 40px;
+  left: 1176.96px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledRequestsTable08 = styled.div`
+  width: 154px;
+  height: 32px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable10 = styled.div`
+  width: 154px;
+  height: 32px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable14 = styled.div`
+  width: 154px;
+  height: 32px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable17 = styled.div`
+  width: 154px;
+  height: 32px;
+  left: 8.40px;
+  top: 10px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledRequestsTable19 = styled.div`
+  width: 154px;
+  height: 32px;
+  left: 8.40px;
+  top: 10.20px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledTableRow01 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow02 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 52px;
+  position: absolute;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow05 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 208px;
+  position: absolute;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow06 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 260px;
+  position: absolute;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow08 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 364px;
+  position: absolute;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledNavbar = styled.div`
+  align-self: stretch;
+  height: 64px;
+  padding-left: 39px;
+  padding-right: 24px;
+  background: #04AF9E;
+  justify-content: space-between;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledFilters = styled.div`
+  width: 1439.20px;
+  height: 36px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+`;
+
+const StyledStatusFilters01 = styled.div`
+  width: 68.41px;
+  height: 24px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+`;
+
+const StyledContainer08 = styled.div`
+  width: 896px;
+  height: 36px;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  display: flex;
+`;
+
+const StyledTableRow = styled.div`
+  width: 1437.20px;
+  height: 40px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+  background: white;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableCell14 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell20 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell38 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell50 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledTableCell56 = styled.div`
+  width: 170.80px;
+  height: 52px;
+  left: 197.34px;
+  top: 0px;
+  position: absolute;
+  border-right: 0.80px #E5E7EB solid;
+`;
+
+const StyledPrimitivediv = styled.div`
+  width: 562.01px;
+  height: 24px;
+  position: relative;
+`;
+
+const StyledContainer07 = styled.div`
+  width: 1437.60px;
+  height: 68.80px;
+  left: 0.80px;
+  top: 560.80px;
+  position: absolute;
+  background: #F9FAFB;
+  border-top: 0.80px rgba(0, 0, 0, 0.10) solid;
+  justify-content: flex-end;
+  align-items: center;
+  display: inline-flex;
+`;
+
+const StyledTableHeader = styled.div`
+  width: 1437.20px;
+  height: 40px;
+  left: 0px;
+  top: 0px;
+  position: absolute;
+`;
+
+const StyledTableRow03 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 104px;
+  position: absolute;
+  background: #F9FAFB;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow04 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 156px;
+  position: absolute;
+  background: #F9FAFB;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow07 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 312px;
+  position: absolute;
+  background: #F9FAFB;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow09 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 416px;
+  position: absolute;
+  background: #F9FAFB;
+  border-bottom: 0.80px rgba(0, 0, 0, 0.10) solid;
+`;
+
+const StyledTableRow10 = styled.div`
+  width: 1437.20px;
+  height: 52px;
+  left: 0px;
+  top: 468px;
+  position: absolute;
+  background: #F9FAFB;
+`;
+
+const StyledStatusFilters = styled.div`
+  width: 1439.20px;
+  height: 24px;
+  left: 0px;
+  top: 60px;
+  position: absolute;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 24px;
+  display: inline-flex;
+`;
+
+const StyledTableBody = styled.div`
+  width: 1437.20px;
+  height: 520px;
+  left: 0px;
+  top: 40px;
+  position: absolute;
+`;
+
+const StyledContainer03 = styled.div`
+  align-self: stretch;
+  height: 148px;
+  position: relative;
+`;
+
+const StyledTable = styled.div`
+  width: 1437.60px;
+  height: 560px;
+  left: 0.80px;
+  top: 0.80px;
+  position: absolute;
+  overflow: hidden;
+`;
+
+const StyledRequestsTable = styled.div`
+  align-self: stretch;
+  height: 630.40px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  outline: 0.80px rgba(0, 0, 0, 0.10) solid;
+  outline-offset: -0.80px;
+`;
+
+const StyledMainContent = styled.div`
+  align-self: stretch;
+  height: 868.40px;
+  padding-top: 18px;
+  padding-left: 40px;
+  padding-right: 40px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  display: flex;
+`;
+
+const StyledApp = styled.div`
+  align-self: stretch;
+  height: 1034.40px;
+  background: white;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+`;
+
+const StyledSolicitante = styled.div`
+  width: 1519px;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: inline-flex;
+`;
+
+export const Solicitante = () => {
+  return (
+    <StyledSolicitante>
+      <StyledNavbar>
+        <StyledContainer>
+          <StyledSlotClone>
+            <StyledIcon />
+          </StyledSlotClone>
+          <StyledImageCCPRCOONECTA  src="https://placehold.co/110x32"/>
+        </StyledContainer>
+        <StyledContainer01>
+          <StyledText>
+            <StyledJooSilva>João Silva</StyledJooSilva>
+          </StyledText>
+          <StyledIcon01>
+            <StyledVector03 />
+            <StyledVector05 />
+          </StyledIcon01>
+        </StyledContainer01>
+      </StyledNavbar>
+      <StyledApp>
+        <StyledContainer02>
+          <StyledHeading1>
+            <StyledSolicitaodeAlteraodeViagem>Solicitação de Alteração de Viagem</StyledSolicitaodeAlteraodeViagem>
+          </StyledHeading1>
+        </StyledContainer02>
+        <StyledRoleBanner>
+          <StyledVisodoSolicitantevocpoderegistrareditar>Visão do Solicitante – você pode registrar, editar e excluir solicitações enquanto não enviadas para aprovação</StyledVisodoSolicitantevocpoderegistrareditar>
+        </StyledRoleBanner>
+        <StyledMainContent>
+          <StyledContainer03>
+            <StyledFilters>
+              <StyledContainer04>
+                <StyledPrimitivebutton>
+                  <StyledPrimitivespan>
+                    <Styled1086POSTOCCPRALVINOPOLIS>1086 - POSTO CCPR ALVINOPOLIS</Styled1086POSTOCCPRALVINOPOLIS>
+                  </StyledPrimitivespan>
+                  <StyledIcon02>
+                    <StyledVector06 />
+                  </StyledIcon02>
+                </StyledPrimitivebutton>
+              </StyledContainer04>
+              <StyledContainer05>
+                <StyledPrimitivebutton01>
+                  <StyledPrimitivespan01>
+                    <StyledOutubro2025>Outubro 2025</StyledOutubro2025>
+                  </StyledPrimitivespan01>
+                  <StyledIcon03>
+                    <StyledVector07 />
+                  </StyledIcon03>
+                </StyledPrimitivebutton01>
+              </StyledContainer05>
+            </StyledFilters>
+            <StyledStatusFilters>
+              <StyledText01>
+                <StyledStatus>Status:</StyledStatus>
+              </StyledText01>
+              <StyledPrimitivediv>
+                <StyledStatusFilters01>
+                  <StyledPrimitivebutton02>
+                    <StyledIcon04>
+                      <StyledVector08 />
+                    </StyledIcon04>
+                  </StyledPrimitivebutton02>
+                  <StyledLabel>
+                    <StyledTodos>Todos</StyledTodos>
+                  </StyledLabel>
+                </StyledStatusFilters01>
+                <StyledStatusFilters02>
+                  <StyledPrimitivebutton03 />
+                  <StyledLabel01>
+                    <StyledPendente>Pendente</StyledPendente>
+                  </StyledLabel01>
+                </StyledStatusFilters02>
+                <StyledStatusFilters03>
+                  <StyledPrimitivebutton04 />
+                  <StyledLabel02>
+                    <StyledEmAlterao>Em Alteração</StyledEmAlterao>
+                  </StyledLabel02>
+                </StyledStatusFilters03>
+                <StyledStatusFilters04>
+                  <StyledPrimitivebutton05 />
+                  <StyledLabel03>
+                    <StyledAprovado>Aprovado</StyledAprovado>
+                  </StyledLabel03>
+                </StyledStatusFilters04>
+                <StyledStatusFilters05>
+                  <StyledPrimitivebutton06 />
+                  <StyledLabel04>
+                    <StyledRejeitado>Rejeitado</StyledRejeitado>
+                  </StyledLabel04>
+                </StyledStatusFilters05>
+              </StyledPrimitivediv>
+            </StyledStatusFilters>
+            <StyledContainer06>
+              <StyledButton>
+                <StyledIcon05>
+                  <StyledVector09 />
+                  <StyledVector10 />
+                </StyledIcon05>
+                <StyledApp01>
+                  <StyledVisualizar>Visualizar</StyledVisualizar>
+                </StyledApp01>
+              </StyledButton>
+              <StyledButton01>
+                <StyledIcon06>
+                  <StyledVector11 />
+                  <StyledVector12 />
+                </StyledIcon06>
+                <StyledApp02>
+                  <StyledEditar>Editar</StyledEditar>
+                </StyledApp02>
+              </StyledButton01>
+              <StyledButton02>
+                <StyledIcon07>
+                  <StyledVector15 />
+                  <StyledVector17 />
+                </StyledIcon07>
+                <StyledApp03>
+                  <StyledExcluir>Excluir</StyledExcluir>
+                </StyledApp03>
+              </StyledButton02>
+              <StyledButton03>
+                <StyledIcon08>
+                  <StyledVector18 />
+                  <StyledVector19 />
+                </StyledIcon08>
+                <StyledApp04>
+                  <StyledEnviarparaAprovao>Enviar para Aprovação</StyledEnviarparaAprovao>
+                </StyledApp04>
+              </StyledButton03>
+              <StyledButton04>
+                <StyledIcon09 />
+                <StyledApp05>
+                  <StyledNovaSolicitao>Nova Solicitação</StyledNovaSolicitao>
+                </StyledApp05>
+              </StyledButton04>
+            </StyledContainer06>
+          </StyledContainer03>
+          <StyledRequestsTable>
+            <StyledContainer07>
+              <StyledContainer08>
+                <StyledContainer09>
+                  <StyledText02>
+                    <StyledItensporpgina>Itens por página:</StyledItensporpgina>
+                  </StyledText02>
+                  <StyledPrimitivebutton07>
+                    <StyledPrimitivespan03>
+                      <Styled10>10</Styled10>
+                    </StyledPrimitivespan03>
+                    <StyledIcon10>
+                      <StyledVector22 />
+                    </StyledIcon10>
+                  </StyledPrimitivebutton07>
+                </StyledContainer09>
+                <StyledText03>
+                  <StyledPgina1de2>Página 1 de 2</StyledPgina1de2>
+                </StyledText03>
+                <StyledContainer10>
+                  <StyledButton05>
+                    <StyledIcon11>
+                      <StyledVector23 />
+                      <StyledVector24 />
+                    </StyledIcon11>
+                  </StyledButton05>
+                  <StyledButton06>
+                    <StyledIcon12>
+                      <StyledVector25 />
+                    </StyledIcon12>
+                  </StyledButton06>
+                  <StyledButton07>
+                    <StyledIcon13>
+                      <StyledVector26 />
+                    </StyledIcon13>
+                  </StyledButton07>
+                  <StyledButton08>
+                    <StyledIcon14>
+                      <StyledVector27 />
+                      <StyledVector28 />
+                    </StyledIcon14>
+                  </StyledButton08>
+                </StyledContainer10>
+              </StyledContainer08>
+            </StyledContainer07>
+            <StyledTable>
+              <StyledTableHeader>
+                <StyledTableRow>
+                  <StyledTableHead>
+                    <StyledSelecionar>Selecionar</StyledSelecionar>
+                  </StyledTableHead>
+                  <StyledTableHead01>
+                    <StyledRequestsTable01>
+                      <StyledText04>
+                        <StyledData>Data</StyledData>
+                      </StyledText04>
+                      <StyledIcon15>
+                        <StyledVector29 />
+                        <StyledVector31 />
+                      </StyledIcon15>
+                    </StyledRequestsTable01>
+                  </StyledTableHead01>
+                  <StyledTableHead02>
+                    <StyledRequestsTable02>
+                      <StyledText05>
+                        <StyledStatus>Status</StyledStatus>
+                      </StyledText05>
+                      <StyledIcon16>
+                        <StyledVector33 />
+                        <StyledVector35 />
+                      </StyledIcon16>
+                    </StyledRequestsTable02>
+                  </StyledTableHead02>
+                  <StyledTableHead03>
+                    <StyledRequestsTable03>
+                      <StyledText06>
+                        <StyledViagem>Viagem</StyledViagem>
+                      </StyledText06>
+                      <StyledIcon17>
+                        <StyledVector37 />
+                        <StyledVector39 />
+                      </StyledIcon17>
+                    </StyledRequestsTable03>
+                  </StyledTableHead03>
+                  <StyledTableHead04>
+                    <StyledRequestsTable04>
+                      <StyledText07>
+                        <StyledMotivo>Motivo</StyledMotivo>
+                      </StyledText07>
+                      <StyledIcon18>
+                        <StyledVector41 />
+                        <StyledVector43 />
+                      </StyledIcon18>
+                    </StyledRequestsTable04>
+                  </StyledTableHead04>
+                  <StyledTableHead05>
+                    <StyledRequestsTable05>
+                      <StyledText08>
+                        <StyledTipodeAlterao>Tipo de Alteração</StyledTipodeAlterao>
+                      </StyledText08>
+                      <StyledIcon19>
+                        <StyledVector45 />
+                        <StyledVector47 />
+                      </StyledIcon19>
+                    </StyledRequestsTable05>
+                  </StyledTableHead05>
+                </StyledTableRow>
+              </StyledTableHeader>
+              <StyledTableBody>
+                <StyledTableRow01>
+                  <StyledTableCell>
+                    <StyledPrimitivebutton08 />
+                  </StyledTableCell>
+                  <StyledTableCell01>
+                    <Styled15032024>15/03/2024</Styled15032024>
+                  </StyledTableCell01>
+                  <StyledTableCell02>
+                    <StyledStatusBadge>
+                      <StyledPENDENTE>PENDENTE</StyledPENDENTE>
+                    </StyledStatusBadge>
+                  </StyledTableCell02>
+                  <StyledTableCell03>
+                    <Styled2390045>2390045</Styled2390045>
+                  </StyledTableCell03>
+                  <StyledTableCell04>
+                    <StyledPrimitivebutton09>
+                      <StyledRequestsTable06>
+                        <StyledAlteraonecessriadevidoamudanaderotapor>Alteração necessária devido a mudança de rota por problemas climáticos na região sul</StyledAlteraonecessriadevidoamudanaderotapor>
+                      </StyledRequestsTable06>
+                    </StyledPrimitivebutton09>
+                  </StyledTableCell04>
+                  <StyledTableCell05>
+                    <StyledAlterarRota>Alterar Rota</StyledAlterarRota>
+                  </StyledTableCell05>
+                </StyledTableRow01>
+                <StyledTableRow02>
+                  <StyledTableCell06>
+                    <StyledPrimitivebutton10 />
+                  </StyledTableCell06>
+                  <StyledTableCell07>
+                    <Styled14032024>14/03/2024</Styled14032024>
+                  </StyledTableCell07>
+                  <StyledTableCell08>
+                    <StyledStatusBadge01>
+                      <StyledEMALTERAO>EM ALTERAÇÃO</StyledEMALTERAO>
+                    </StyledStatusBadge01>
+                  </StyledTableCell08>
+                  <StyledTableCell09>
+                    <Styled2390046>2390046</Styled2390046>
+                  </StyledTableCell09>
+                  <StyledTableCell10>
+                    <StyledPrimitivebutton11>
+                      <StyledRequestsTable07>
+                        <StyledAjustenalitragemdosvalesconformesolicitao>Ajuste na litragem dos vales conforme solicitação do cliente</StyledAjustenalitragemdosvalesconformesolicitao>
+                      </StyledRequestsTable07>
+                    </StyledPrimitivebutton11>
+                  </StyledTableCell10>
+                  <StyledTableCell11>
+                    <StyledAlterarlitragemvales>alterar-litragem-vales</StyledAlterarlitragemvales>
+                  </StyledTableCell11>
+                </StyledTableRow02>
+                <StyledTableRow03>
+                  <StyledTableCell12>
+                    <StyledPrimitivebutton12 />
+                  </StyledTableCell12>
+                  <StyledTableCell13>
+                    <Styled13032024>13/03/2024</Styled13032024>
+                  </StyledTableCell13>
+                  <StyledTableCell14>
+                    <StyledRequestsTable08>
+                      <StyledStatusBadge02>
+                        <StyledAPROVADO>APROVADO</StyledAPROVADO>
+                      </StyledStatusBadge02>
+                      <StyledPrimitivebutton13>
+                        <StyledIcon20>
+                          <StyledVector49 />
+                          <StyledVector50 />
+                        </StyledIcon20>
+                      </StyledPrimitivebutton13>
+                    </StyledRequestsTable08>
+                  </StyledTableCell14>
+                  <StyledTableCell15>
+                    <Styled2390047>2390047</Styled2390047>
+                  </StyledTableCell15>
+                  <StyledTableCell16>
+                    <StyledPrimitivebutton14>
+                      <StyledRequestsTable09>
+                        <StyledMudanadedestino>Mudança de destino</StyledMudanadedestino>
+                      </StyledRequestsTable09>
+                    </StyledPrimitivebutton14>
+                  </StyledTableCell16>
+                  <StyledTableCell17>
+                    <StyledAlterarDestino>Alterar Destino</StyledAlterarDestino>
+                  </StyledTableCell17>
+                </StyledTableRow03>
+                <StyledTableRow04>
+                  <StyledTableCell18>
+                    <StyledPrimitivebutton15 />
+                  </StyledTableCell18>
+                  <StyledTableCell19>
+                    <Styled12022024>12/02/2024</Styled12022024>
+                  </StyledTableCell19>
+                  <StyledTableCell20>
+                    <StyledRequestsTable10>
+                      <StyledStatusBadge03>
+                        <StyledREJEITADO>REJEITADO</StyledREJEITADO>
+                      </StyledStatusBadge03>
+                      <StyledPrimitivebutton16>
+                        <StyledIcon21>
+                          <StyledVector51 />
+                          <StyledVector52 />
+                        </StyledIcon21>
+                      </StyledPrimitivebutton16>
+                    </StyledRequestsTable10>
+                  </StyledTableCell20>
+                  <StyledTableCell21>
+                    <Styled2390048>2390048</Styled2390048>
+                  </StyledTableCell21>
+                  <StyledTableCell22>
+                    <StyledPrimitivebutton17>
+                      <StyledRequestsTable11>
+                        <StyledSolicitaodealteraoderotaparaSoPaulo>Solicitação de alteração de rota para São Paulo</StyledSolicitaodealteraoderotaparaSoPaulo>
+                      </StyledRequestsTable11>
+                    </StyledPrimitivebutton17>
+                  </StyledTableCell22>
+                  <StyledTableCell23>
+                    <StyledAlterarRota01>Alterar Rota</StyledAlterarRota01>
+                  </StyledTableCell23>
+                </StyledTableRow04>
+                <StyledTableRow05>
+                  <StyledTableCell24>
+                    <StyledPrimitivebutton18 />
+                  </StyledTableCell24>
+                  <StyledTableCell25>
+                    <Styled10012024>10/01/2024</Styled10012024>
+                  </StyledTableCell25>
+                  <StyledTableCell26>
+                    <StyledStatusBadge04>
+                      <StyledPENDENTE01>PENDENTE</StyledPENDENTE01>
+                    </StyledStatusBadge04>
+                  </StyledTableCell26>
+                  <StyledTableCell27>
+                    <Styled2390049>2390049</Styled2390049>
+                  </StyledTableCell27>
+                  <StyledTableCell28>
+                    <StyledPrimitivebutton19>
+                      <StyledRequestsTable12>
+                        <StyledAjustedecronogramaparaRiodeJaneiro>Ajuste de cronograma para Rio de Janeiro</StyledAjustedecronogramaparaRiodeJaneiro>
+                      </StyledRequestsTable12>
+                    </StyledPrimitivebutton19>
+                  </StyledTableCell28>
+                  <StyledTableCell29>
+                    <StyledAlterarCronograma>Alterar Cronograma</StyledAlterarCronograma>
+                  </StyledTableCell29>
+                </StyledTableRow05>
+                <StyledTableRow06>
+                  <StyledTableCell30>
+                    <StyledPrimitivebutton20 />
+                  </StyledTableCell30>
+                  <StyledTableCell31>
+                    <Styled20032024>20/03/2024</Styled20032024>
+                  </StyledTableCell31>
+                  <StyledTableCell32>
+                    <StyledStatusBadge05>
+                      <StyledEMALTERAO01>EM ALTERAÇÃO</StyledEMALTERAO01>
+                    </StyledStatusBadge05>
+                  </StyledTableCell32>
+                  <StyledTableCell33>
+                    <Styled2390050>2390050</Styled2390050>
+                  </StyledTableCell33>
+                  <StyledTableCell34>
+                    <StyledPrimitivebutton21>
+                      <StyledRequestsTable13>
+                        <StyledAlteraodemotoristaporindisponibilidade>Alteração de motorista por indisponibilidade</StyledAlteraodemotoristaporindisponibilidade>
+                      </StyledRequestsTable13>
+                    </StyledPrimitivebutton21>
+                  </StyledTableCell34>
+                  <StyledTableCell35>
+                    <StyledAlterartransportadoraplacacaminhao>alterar-transportadora-placa-caminhao</StyledAlterartransportadoraplacacaminhao>
+                  </StyledTableCell35>
+                </StyledTableRow06>
+                <StyledTableRow07>
+                  <StyledTableCell36>
+                    <StyledPrimitivebutton22 />
+                  </StyledTableCell36>
+                  <StyledTableCell37>
+                    <Styled18032024>18/03/2024</Styled18032024>
+                  </StyledTableCell37>
+                  <StyledTableCell38>
+                    <StyledRequestsTable14>
+                      <StyledStatusBadge06>
+                        <StyledAPROVADO01>APROVADO</StyledAPROVADO01>
+                      </StyledStatusBadge06>
+                      <StyledPrimitivebutton23>
+                        <StyledIcon22>
+                          <StyledVector53 />
+                          <StyledVector54 />
+                        </StyledIcon22>
+                      </StyledPrimitivebutton23>
+                    </StyledRequestsTable14>
+                  </StyledTableCell38>
+                  <StyledTableCell39>
+                    <Styled2390051>2390051</Styled2390051>
+                  </StyledTableCell39>
+                  <StyledTableCell40>
+                    <StyledPrimitivebutton24>
+                      <StyledRequestsTable15>
+                        <StyledMudanadeveculopormanutenopreventiva>Mudança de veículo por manutenção preventiva</StyledMudanadeveculopormanutenopreventiva>
+                      </StyledRequestsTable15>
+                    </StyledPrimitivebutton24>
+                  </StyledTableCell40>
+                  <StyledTableCell41>
+                    <StyledAlterarVeculo>Alterar Veículo</StyledAlterarVeculo>
+                  </StyledTableCell41>
+                </StyledTableRow07>
+                <StyledTableRow08>
+                  <StyledTableCell42>
+                    <StyledPrimitivebutton25 />
+                  </StyledTableCell42>
+                  <StyledTableCell43>
+                    <Styled16032024>16/03/2024</Styled16032024>
+                  </StyledTableCell43>
+                  <StyledTableCell44>
+                    <StyledStatusBadge07>
+                      <StyledPENDENTE02>PENDENTE</StyledPENDENTE02>
+                    </StyledStatusBadge07>
+                  </StyledTableCell44>
+                  <StyledTableCell45>
+                    <Styled2390052>2390052</Styled2390052>
+                  </StyledTableCell45>
+                  <StyledTableCell46>
+                    <StyledPrimitivebutton26>
+                      <StyledRequestsTable16>
+                        <StyledReagendamentoporferiadomunicipal>Reagendamento por feriado municipal</StyledReagendamentoporferiadomunicipal>
+                      </StyledRequestsTable16>
+                    </StyledPrimitivebutton26>
+                  </StyledTableCell46>
+                  <StyledTableCell47>
+                    <StyledAlterardataviagem>alterar-data-viagem</StyledAlterardataviagem>
+                  </StyledTableCell47>
+                </StyledTableRow08>
+                <StyledTableRow09>
+                  <StyledTableCell48>
+                    <StyledPrimitivebutton27 />
+                  </StyledTableCell48>
+                  <StyledTableCell49>
+                    <Styled15022024>15/02/2024</Styled15022024>
+                  </StyledTableCell49>
+                  <StyledTableCell50>
+                    <StyledRequestsTable17>
+                      <StyledStatusBadge08>
+                        <StyledREJEITADO01>REJEITADO</StyledREJEITADO01>
+                      </StyledStatusBadge08>
+                      <StyledPrimitivebutton28>
+                        <StyledIcon23>
+                          <StyledVector55 />
+                          <StyledVector56 />
+                        </StyledIcon23>
+                      </StyledPrimitivebutton28>
+                    </StyledRequestsTable17>
+                  </StyledTableCell50>
+                  <StyledTableCell51>
+                    <Styled2390053>2390053</Styled2390053>
+                  </StyledTableCell51>
+                  <StyledTableCell52>
+                    <StyledPrimitivebutton29>
+                      <StyledRequestsTable18>
+                        <StyledSolicitaodealteraoforadoprazo>Solicitação de alteração fora do prazo</StyledSolicitaodealteraoforadoprazo>
+                      </StyledRequestsTable18>
+                    </StyledPrimitivebutton29>
+                  </StyledTableCell52>
+                  <StyledTableCell53>
+                    <StyledAlterarRota02>Alterar Rota</StyledAlterarRota02>
+                  </StyledTableCell53>
+                </StyledTableRow09>
+                <StyledTableRow10>
+                  <StyledTableCell54>
+                    <StyledPrimitivebutton30 />
+                  </StyledTableCell54>
+                  <StyledTableCell55>
+                    <Styled14022024>14/02/2024</Styled14022024>
+                  </StyledTableCell55>
+                  <StyledTableCell56>
+                    <StyledRequestsTable19>
+                      <StyledStatusBadge09>
+                        <StyledAPROVADO02>APROVADO</StyledAPROVADO02>
+                      </StyledStatusBadge09>
+                      <StyledPrimitivebutton31>
+                        <StyledIcon24>
+                          <StyledVector57 />
+                          <StyledVector58 />
+                        </StyledIcon24>
+                      </StyledPrimitivebutton31>
+                    </StyledRequestsTable19>
+                  </StyledTableCell56>
+                  <StyledTableCell57>
+                    <Styled2390054>2390054</Styled2390054>
+                  </StyledTableCell57>
+                  <StyledTableCell58>
+                    <StyledPrimitivebutton32>
+                      <StyledRequestsTable20>
+                        <StyledAjustedehorrioconformedisponibilidadedoclie>Ajuste de horário conforme disponibilidade do cliente</StyledAjustedehorrioconformedisponibilidadedoclie>
+                      </StyledRequestsTable20>
+                    </StyledPrimitivebutton32>
+                  </StyledTableCell58>
+                  <StyledTableCell59>
+                    <StyledAlterarHorrio>Alterar Horário</StyledAlterarHorrio>
+                  </StyledTableCell59>
+                </StyledTableRow10>
+              </StyledTableBody>
+            </StyledTable>
+          </StyledRequestsTable>
+        </StyledMainContent>
+      </StyledApp>
+    </StyledSolicitante>
+  );
+};
